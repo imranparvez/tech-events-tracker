@@ -1,15 +1,15 @@
 [
   {
-    "source": "Luma",
-    "title": "Hackathon for Good: AI by Women, for Women",
-    "url": "https://lu.ma/equals-utwi",
-    "location": "Amsterdam, Netherlands",
-    "dates": "Nov 28, 2026 \u00b7 10:00 AM",
-    "sort_date": "2026-11-28 09:00:00",
+    "source": "Meetup",
+    "title": "San Diego Tech Coffee Online",
+    "url": "https://www.meetup.com/sandiego-tech-coffee/events/317383796/",
+    "location": "Online",
+    "dates": "Dec 01, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-01 09:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Equals",
+    "organization": "San Diego Tech Coffee",
     "curated": false
   },
   {
@@ -78,19 +78,6 @@
     "curated": true
   },
   {
-    "source": "Meetup",
-    "title": "Where is AI in 2026 and Where is it Going?",
-    "url": "https://www.meetup.com/ai-safety-awareness-group-mesa/events/317371632/",
-    "location": "Mesa, AZ",
-    "dates": "Dec 03, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-03 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Safety Awareness Group Mesa",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "Future of Finance Day",
     "url": "https://lu.ma/0c5xpsjx",
@@ -153,19 +140,6 @@
     "themes": [],
     "prize": "",
     "organization": "Claude Community Events",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI in AZ with Julia McCoy",
-    "url": "https://www.meetup.com/ai-arizona/events/316780795/",
-    "location": "Scottsdale, AZ",
-    "dates": "Dec 11, 2026 \u00b7 5:00 PM",
-    "sort_date": "2026-12-11 17:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Arizona",
     "curated": false
   },
   {
