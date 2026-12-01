@@ -1,31 +1,5 @@
 [
   {
-    "source": "Meetup",
-    "title": "From Idea to Selling in 7 Days: Build Your Sales Funnel with Claude [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317513593/",
-    "location": "Online",
-    "dates": "Nov 30, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-11-30 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The AI Briefing Room",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Give Claude Your Playbook: An AI Assistant Trained on Your Business [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317273680/",
-    "location": "Online",
-    "dates": "Dec 01, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-01 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The AI Briefing Room",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "AI for Personal Health and Well-being: Open Mic Edition",
     "url": "https://lu.ma/ai-for-personal-health",
@@ -52,19 +26,6 @@
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
-    "url": "https://www.meetup.com/ac-dfw/events/317402586/",
-    "location": "Online",
-    "dates": "Dec 02, 2026 \u00b7 4:00 PM",
-    "sort_date": "2026-12-02 16:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Analytics.Club Dallas",
-    "curated": false
-  },
-  {
     "source": "Luma",
     "title": "AI Communities Working Group @ The Stack (invite-only)",
     "url": "https://lu.ma/ai-communities-working-group",
@@ -76,6 +37,19 @@
     "prize": "",
     "organization": "The Stack",
     "curated": true
+  },
+  {
+    "source": "Meetup",
+    "title": "Building AI Applications at Scale (Chicago)",
+    "url": "https://www.meetup.com/real-time-analytics-and-ai/events/317483260/",
+    "location": "Chicago, IL",
+    "dates": "Dec 03, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-03 16:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Real Time Data Lakes and AI",
+    "curated": false
   },
   {
     "source": "Luma",
@@ -117,6 +91,19 @@
     "curated": true
   },
   {
+    "source": "Meetup",
+    "title": "Intro to Databases for AI (Relational, NoSQL, Vector)",
+    "url": "https://www.meetup.com/eli-the-computer-guy/events/317607032/",
+    "location": "Online",
+    "dates": "Dec 04, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-04 15:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Eli the Computer Guy",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Future of Finance Day",
     "url": "https://lu.ma/0c5xpsjx",
@@ -130,8 +117,21 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "Building with AI: Elastic \u00d7 AI Security Engineers",
+    "url": "https://www.meetup.com/elastic-chicago-user-group/events/317209153/",
+    "location": "Chicago, IL",
+    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-08 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Elastic Chicago User Group",
+    "curated": false
+  },
+  {
     "source": "Luma",
-    "title": "FDE Amsterdam \u2014 Making Real Browser Workflows Agent-Ready",
+    "title": "FDE Amsterdam \u2014 Making Real Workflows Agent-Ready",
     "url": "https://lu.ma/bnxfw9xb",
     "location": "Amsterdam, Netherlands",
     "dates": "Dec 09, 2026 \u00b7 6:00 PM",
@@ -153,19 +153,6 @@
     "themes": [],
     "prize": "",
     "organization": "Claude Community Events",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Geeks&&Tech Tuesdays",
-    "url": "https://www.meetup.com/meetup-group-umecjcqo/events/317290287/",
-    "location": "San Antonio, TX",
-    "dates": "Dec 15, 2026 \u00b7 9:00 AM",
-    "sort_date": "2026-12-15 09:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Geeks&& Community",
     "curated": false
   },
   {
