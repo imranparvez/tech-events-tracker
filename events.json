@@ -1,80 +1,15 @@
 [
   {
-    "source": "Luma",
-    "title": "Founders Mesh: The Uncorporate Party | Startups, VCs, and Teams",
-    "url": "https://lu.ma/8tpg5nhf",
-    "location": "Amsterdam, Netherlands",
-    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-03 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Founders Mesh",
-    "curated": false
-  },
-  {
-    "source": "Luma",
-    "title": "Hackers & Founders Meetup",
-    "url": "https://lu.ma/7q8ds0ar",
-    "location": "Amsterdam, Netherlands",
-    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-03 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Hackers & Founders Amsterdam",
-    "curated": true
-  },
-  {
     "source": "Meetup",
-    "title": "Build an AI-Powered Job Search with n8n",
-    "url": "https://www.meetup.com/portland-n8n-meetup-group/events/317401784/",
-    "location": "Online",
-    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-03 19:00:00",
+    "title": "IVGDA Chicago - Game Developers' Meetup",
+    "url": "https://www.meetup.com/indie-game-developers-association/events/317667722/",
+    "location": "Chicago, IL",
+    "dates": "Dec 05, 2026 \u00b7 2:00 PM",
+    "sort_date": "2026-12-05 14:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Portland n8n & AI Automation Meetup",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Intro to Databases for AI (Relational, NoSQL, Vector)",
-    "url": "https://www.meetup.com/eli-the-computer-guy/events/317607032/",
-    "location": "Online",
-    "dates": "Dec 04, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-04 15:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Eli the Computer Guy",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI Safety Monday with Patrick Kelly (cyberarmor.ai): From Demo to Deployment",
-    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639181/",
-    "location": "Online",
-    "dates": "Dec 07, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-07 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI 2030: Responsible Artificial Intelligence for All",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "FinTech AI Tuesday with Krishna Yarlagadda: Procurement-Ready AI",
-    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639182/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-08 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI 2030: Responsible Artificial Intelligence for All",
+    "organization": "Indie Video Game Developers Association",
     "curated": false
   },
   {
@@ -88,6 +23,19 @@
     "themes": [],
     "prize": "",
     "organization": "Techstars ABN AMRO Future of Finance",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Building with AI: Elastic \u00d7 AI Security Engineers",
+    "url": "https://www.meetup.com/elastic-chicago-user-group/events/317209153/",
+    "location": "Chicago, IL",
+    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-08 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Elastic Chicago User Group",
     "curated": false
   },
   {
@@ -117,6 +65,19 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "The AI Productivity Paradox | 8th Chicago Meetup",
+    "url": "https://www.meetup.com/the-test-tribe-chicago/events/317581498/",
+    "location": "Chicago, IL",
+    "dates": "Dec 09, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-09 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The Test Tribe Chicago",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "The Stack Construction Tour [Invite-Only]",
     "url": "https://lu.ma/sl5yow9w",
@@ -131,15 +92,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
-    "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
+    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317291959/",
+    "location": "Chicago, IL",
+    "dates": "Dec 17, 2026 \u00b7 5:30 PM",
+    "sort_date": "2026-12-17 17:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
     "curated": false
   },
   {
@@ -153,6 +114,19 @@
     "themes": [],
     "prize": "",
     "organization": "The Stack",
+    "curated": true
+  },
+  {
+    "source": "Luma",
+    "title": "Hackers & Founders Meetup",
+    "url": "https://lu.ma/0zrijmq2",
+    "location": "Amsterdam, Netherlands",
+    "dates": "Feb 04, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-02-04 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Hackers & Founders Amsterdam",
     "curated": true
   }
 ]
