@@ -1,15 +1,28 @@
 [
   {
-    "source": "Meetup",
-    "title": "IVGDA Chicago - Game Developers' Meetup",
-    "url": "https://www.meetup.com/indie-game-developers-association/events/317667722/",
-    "location": "Chicago, IL",
-    "dates": "Dec 05, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-05 14:00:00",
+    "source": "Luma",
+    "title": "Last Call: Founders Breakfast by Tech Makers",
+    "url": "https://lu.ma/tech-9yp5",
+    "location": "Amsterdam, Netherlands",
+    "dates": "Dec 07, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-07 08:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Indie Video Game Developers Association",
+    "organization": "Tech Makers",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "qBraid: Quantum Developer Day",
+    "url": "https://www.meetup.com/seattle-quantum-computing-meetup/events/317547057/",
+    "location": "Online",
+    "dates": "Dec 07, 2026 \u00b7 10:00 AM",
+    "sort_date": "2026-12-07 10:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Seattle Quantum Computing Meetup",
     "curated": false
   },
   {
@@ -23,19 +36,6 @@
     "themes": [],
     "prize": "",
     "organization": "Techstars ABN AMRO Future of Finance",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Building with AI: Elastic \u00d7 AI Security Engineers",
-    "url": "https://www.meetup.com/elastic-chicago-user-group/events/317209153/",
-    "location": "Chicago, IL",
-    "dates": "Dec 08, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-08 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Elastic Chicago User Group",
     "curated": false
   },
   {
@@ -66,15 +66,28 @@
   },
   {
     "source": "Meetup",
-    "title": "The AI Productivity Paradox | 8th Chicago Meetup",
-    "url": "https://www.meetup.com/the-test-tribe-chicago/events/317581498/",
-    "location": "Chicago, IL",
-    "dates": "Dec 09, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-09 18:00:00",
+    "title": "Customers Are Using AI to Find Businesses. Can They Find Yours?",
+    "url": "https://www.meetup.com/ai-marketing-meetup-group/events/317649724/",
+    "location": "Online",
+    "dates": "Dec 14, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-14 16:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The Test Tribe Chicago",
+    "organization": "AI + Marketing Meetup Group",
+    "curated": false
+  },
+  {
+    "source": "Luma",
+    "title": "Wonderful x Reson8: a Fireside on Voice Agents in Production",
+    "url": "https://lu.ma/476gjefq",
+    "location": "Amsterdam, Netherlands",
+    "dates": "Dec 15, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-15 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Personal",
     "curated": false
   },
   {
@@ -92,15 +105,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
-    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317291959/",
-    "location": "Chicago, IL",
-    "dates": "Dec 17, 2026 \u00b7 5:30 PM",
-    "sort_date": "2026-12-17 17:30:00",
+    "title": "Let's talk AI",
+    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+    "location": "Online",
+    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
+    "sort_date": "2026-12-19 14:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
+    "organization": "AI Office Hours",
     "curated": false
   },
   {
