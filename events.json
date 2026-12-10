@@ -1,67 +1,500 @@
 [
   {
-    "source": "Meetup",
-    "title": "AI COMMUNITY NIGHT - Tuesdays @7pm (FREE|Remote) - a group-led event",
-    "url": "https://www.meetup.com/ai-growth-circle/events/317016385/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-08 19:00:00",
+    "source": "Eventbrite",
+    "title": "[School of Tech]: Data Warehousing Masterclass + Official Certificate \u20ac249",
+    "url": "https://www.eventbrite.nl/e/school-of-tech-data-warehousing-masterclass-official-certificate-249-tickets-1999694961460",
+    "location": "Amsterdam, Paasheuvelweg 20",
+    "dates": "Dec 09, 2026 \u00b7 7:30 PM",
+    "sort_date": "2026-12-09 19:30:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "datawarehousing"
+    ],
     "prize": "",
-    "organization": "AI Growth Circle",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "[MR-DATA.NL]:Business Intelligence Strategy + Official Certificate (14-days",
+    "url": "https://www.eventbrite.nl/e/mr-datanlbusiness-intelligence-strategy-official-certificate-14-days-tickets-1999696629449",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-10 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Class, Training, or Workshop",
+      "data_intelligence"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "[School of Tech] Big Data & Privacy GDPR + Official Certificate (14-Days)",
+    "url": "https://www.eventbrite.nl/e/school-of-tech-big-data-privacy-gdpr-official-certificate-14-days-tickets-1999755501537",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-10 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "gdpr_certificate"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Become Business Analyst + Official Certificate (14-Day BootCamp - \u20ac249 All-",
+    "url": "https://www.eventbrite.nl/e/become-business-analyst-official-certificate-14-day-bootcamp-249-all--tickets-2001763043148",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-10 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Businessanalyst"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Business Intelligence Strategy + Official Certificate (14-Day BootCamp",
+    "url": "https://www.eventbrite.nl/e/business-intelligence-strategy-official-certificate-14-day-bootcamp-tickets-2001585188179",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-10 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Businessintelligence"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "ERP for Beginners + Official Certificate (14-Day BootCamp - \u20ac249 All-In)",
+    "url": "https://www.eventbrite.nl/e/erp-for-beginners-official-certificate-14-day-bootcamp-249-all-in-tickets-2001509851846",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-10 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "officialcertificate"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Business Lunch Park Cafe - lets network",
+    "url": "https://www.eventbrite.nl/e/business-lunch-park-cafe-lets-network-tickets-2002390933184",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 11:30 AM",
+    "sort_date": "2026-12-10 11:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Performance Management + Official Certificate (14-Day BootCamp - \u20ac249 All",
+    "url": "https://www.eventbrite.nl/e/performance-management-official-certificate-14-day-bootcamp-249-all-tickets-2001518444547",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 1:00 PM",
+    "sort_date": "2026-12-10 13:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Careeradvancement"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Scrum Methodology & Data Pros + Official Certificate 14-Day Boot Camp",
+    "url": "https://www.eventbrite.nl/e/scrum-methodology-data-pros-official-certificate-14-day-boot-camp-tickets-1999749848629",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-10 15:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Agileprojectmanagement"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI4ALL Amsterdam Meetup:  Roundtable & Networking",
+    "url": "https://www.eventbrite.nl/e/ai4all-amsterdam-meetup-roundtable-networking-tickets-2004777187535",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-10 17:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "Ai4all"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Data Warehousing Masterclass + Official Certificate (14-Day BootCamp - \u20ac249",
+    "url": "https://www.eventbrite.nl/e/data-warehousing-masterclass-official-certificate-14-day-bootcamp-249-tickets-2001578473094",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-10 17:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "data_warehousing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Moldova and the Netherlands: Business Opportunities in an Enlarging Europe",
+    "url": "https://www.eventbrite.ie/e/moldova-and-the-netherlands-business-opportunities-in-an-enlarging-europe-tickets-2002289336305",
+    "location": "Hoofddorp, NH",
+    "dates": "Dec 10, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-10 17:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Conference",
+      "market_expansion"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "Can AI Help Us Break the Cycle of Poverty?",
-    "url": "https://www.meetup.com/ai-for-a-better-world-postpossible/events/317547219/",
-    "location": "Online",
-    "dates": "Dec 08, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-08 19:00:00",
+    "title": "Play pool. Talk tech",
+    "url": "https://www.meetup.com/tech-talent-pool/events/317052969/",
+    "location": "Portland, OR",
+    "dates": "Dec 10, 2026 \u00b7 5:30 PM",
+    "sort_date": "2026-12-10 17:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI For A Better World - PostPossible",
+    "organization": "Tech talent pool",
     "curated": false
   },
   {
-    "source": "Meetup",
-    "title": "The AI-Ready Enterprise: Google Cloud Skills Your Workforce Needs for 2027",
-    "url": "https://www.meetup.com/maryland-education-technology-meetup-group/events/317550689/",
-    "location": "Online",
-    "dates": "Dec 09, 2026 \u00b7 9:00 AM",
-    "sort_date": "2026-12-09 09:00:00",
+    "source": "Eventbrite",
+    "title": "Business Intelligence Competency Center + Official Certificat  [MR-DATA.NL]",
+    "url": "https://www.eventbrite.nl/e/business-intelligence-competency-center-official-certificat-mr-datanl-tickets-2004130748017",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Businessintelligence"
+    ],
     "prize": "",
-    "organization": "Maryland Events on  New Technology and Education",
+    "organization": "",
     "curated": false
   },
   {
-    "source": "Luma",
-    "title": "FDE Amsterdam \u2014 Making Real Workflows Agent-Ready",
-    "url": "https://lu.ma/bnxfw9xb",
-    "location": "Amsterdam, Netherlands",
-    "dates": "Dec 09, 2026 \u00b7 6:00 PM",
-    "sort_date": "2026-12-09 17:00:00",
+    "source": "Eventbrite",
+    "title": "Business Intelligence Strateg + Official Certificate  [MR-DATA.NL]",
+    "url": "https://www.eventbrite.nl/e/business-intelligence-strateg-official-certificate-mr-datanl-tickets-2004126875434",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Businessintelligence"
+    ],
     "prize": "",
-    "organization": "Webfuse",
+    "organization": "",
     "curated": false
   },
   {
-    "source": "Luma",
-    "title": "Amsterdam | Claude Community \"Year in Review\"",
-    "url": "https://lu.ma/claude-x37l",
-    "location": "Amsterdam, Netherlands",
-    "dates": "Dec 09, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-09 18:00:00",
+    "source": "Eventbrite",
+    "title": "Business Intelligence Tool + Official Certificate (14-Day BootCamp - \u20ac249)",
+    "url": "https://www.eventbrite.nl/e/business-intelligence-tool-official-certificate-14-day-bootcamp-249-tickets-2004125969725",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
     "state": "upcoming",
-    "themes": [],
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Businessintelligence"
+    ],
     "prize": "",
-    "organization": "Claude Community Events",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Business Intelligence Tools  [MR-DATA.NL] + Official Certificate",
+    "url": "https://www.eventbrite.nl/e/business-intelligence-tools-mr-datanl-official-certificate-tickets-2005040413852",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Class, Training, or Workshop",
+      "Businessintelligence"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Dinner with Entrepreneurs | Amsterdam",
+    "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-amsterdam-tickets-1859074735579",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Internet of Things Data + Official Certificate (14-Day BootCamp - \u20ac249 ALL",
+    "url": "https://www.eventbrite.nl/e/internet-of-things-data-official-certificate-14-day-bootcamp-249-all-tickets-2001765328985",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-10 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "officialcertificate"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "[School of Tech]SEO / SEA Web Analytics + Official Certificate (14-Days)",
+    "url": "https://www.eventbrite.nl/e/school-of-techseo-sea-web-analytics-official-certificate-14-days-tickets-1999753534654",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:30 PM",
+    "sort_date": "2026-12-10 19:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "seo_sea_training"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Big Data & Recht Training + Official Certificate (14-Day BootCamp - \u20ac249",
+    "url": "https://www.eventbrite.nl/e/big-data-recht-training-official-certificate-14-day-bootcamp-249-tickets-1999756385180",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 10, 2026 \u00b7 7:30 PM",
+    "sort_date": "2026-12-10 19:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "trainingbootcamp"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Swell Connect - Year End Celebration!",
+    "url": "https://www.eventbrite.com/e/swell-connect-year-end-celebration-tickets-2004450583654",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 13, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-13 15:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Inspiration"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Certified Training | Professional Scrum Product Owner - Advanced (PSPO-A)",
+    "url": "https://www.eventbrite.nl/e/certified-training-professional-scrum-product-owner-advanced-pspo-a-tickets-1982962993694",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 14, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-14 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Class, Training, or Workshop"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Creating and publishing cloud-native geospatial data",
+    "url": "https://www.eventbrite.nl/e/creating-and-publishing-cloud-native-geospatial-data-tickets-2004838684474",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 14, 2026 \u00b7 9:30 AM",
+    "sort_date": "2026-12-14 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Class, Training, or Workshop",
+      "Cloudnative"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Golden Circle netwerk Event MASTERS EXPO",
+    "url": "https://www.eventbrite.nl/e/golden-circle-netwerk-event-masters-expo-tickets-2003310596923",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 14, 2026 \u00b7 11:00 AM",
+    "sort_date": "2026-12-14 11:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Golden Circle network Event MASTERS EXPO (English)",
+    "url": "https://www.eventbrite.nl/e/golden-circle-network-event-masters-expo-english-tickets-2003262669571",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 14, 2026 \u00b7 2:30 PM",
+    "sort_date": "2026-12-14 14:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Monday",
+    "url": "https://www.eventbrite.nl/e/ai-monday-tickets-2000986397179",
+    "location": "Huizen, NH",
+    "dates": "Dec 14, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-14 17:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "Machinelearning"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Monday: Gevonden worden in AI",
+    "url": "https://www.eventbrite.nl/e/ai-monday-gevonden-worden-in-ai-tickets-2003972780532",
+    "location": "Huizen, NH",
+    "dates": "Dec 14, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-14 17:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "Machinelearning"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
@@ -75,6 +508,41 @@
     "themes": [],
     "prize": "",
     "organization": "Claude Community Events",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Up-to-date met Laurens Dassen & Juliet Broersen - Amsterdam",
+    "url": "https://www.eventbrite.nl/e/tickets-up-to-date-met-laurens-dassen-juliet-broersen-amsterdam-2004475765975",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 14, 2026 \u00b7 7:30 PM",
+    "sort_date": "2026-12-14 19:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Seminar or Talk"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Investor Connect: Pitch & Networking \u2014 Amsterdam",
+    "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-amsterdam-tickets-2004859703342",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 16, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-16 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
@@ -92,15 +560,370 @@
   },
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
-    "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "title": "Beers with Engineers",
+    "url": "https://www.meetup.com/pdxbwe/events/315307232/",
+    "location": "Portland, OR",
+    "dates": "Dec 17, 2026 \u00b7 5:00 PM",
+    "sort_date": "2026-12-17 17:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "Beers with Engineers",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "End of year social / collaboration with Portland Design Thinkers",
+    "url": "https://www.meetup.com/chifoo-computer-human-interaction-forum-of-oregon/events/317402238/",
+    "location": "Portland, OR",
+    "dates": "Dec 17, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-17 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "CHIFOO",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Out in Tech Amsterdam | Third Thursdays",
+    "url": "https://www.eventbrite.com/e/out-in-tech-amsterdam-third-thursdays-registration-1318589800589",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 17, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-17 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Technology"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Visionboard Masterclass",
+    "url": "https://www.eventbrite.nl/e/tickets-visionboard-masterclass-2005536826636",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 18, 2026 \u00b7 10:00 AM",
+    "sort_date": "2026-12-18 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Businesswomen"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI & Tech Networking Event in Amsterdam by Startup Valley",
+    "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-amsterdam-by-startup-valley-tickets-2003702944445",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Career"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Business Networking & Startup Pitch Night in Amsterdam",
+    "url": "https://www.eventbrite.com/e/business-networking-startup-pitch-night-in-amsterdam-tickets-2002550516502",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Career"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Pitch & Networking Amsterdam",
+    "url": "https://www.eventbrite.com/e/startup-pitch-networking-amsterdam-tickets-2002550758225",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Career"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startups & Networking Amsterdam",
+    "url": "https://www.eventbrite.com/e/startups-networking-amsterdam-tickets-2002550615799",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech & Business Networking in Amsterdam",
+    "url": "https://www.eventbrite.com/e/tech-business-networking-in-amsterdam-tickets-2002550511487",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech Networking Event by Startup Valley in Amsterdam",
+    "url": "https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-amsterdam-tickets-2002550753210",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 22, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-22 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Career"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Coffee & Art business  event - we make networking FUN",
+    "url": "https://www.eventbrite.nl/e/coffee-art-business-event-we-make-networking-fun-tickets-2003258430893",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 28, 2026 \u00b7 12:30 PM",
+    "sort_date": "2026-12-28 12:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "ROOFTOP End Year Business Lunch",
+    "url": "https://www.eventbrite.nl/e/tickets-rooftop-end-year-business-lunch-2004084948028",
+    "location": "Amsterdam, NH",
+    "dates": "Dec 30, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-30 12:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Netwerken"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Pitch Night and Networking in Amsterdam",
+    "url": "https://www.eventbrite.com/e/startup-pitch-night-and-networking-in-amsterdam-tickets-2005686945646",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 06, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-06 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Netwerk Coffee Meet Up & Visionboard 2027 maken",
+    "url": "https://www.eventbrite.nl/e/netwerk-coffee-meet-up-visionboard-2027-maken-tickets-2003314791469",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 07, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-01-07 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Koffiedik Kijken 2027",
+    "url": "https://www.eventbrite.nl/e/tickets-koffiedik-kijken-2027-2003699569350",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 07, 2027 \u00b7 3:30 PM",
+    "sort_date": "2027-01-07 15:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "PizzAI - AI in 2027: agentic builders en transformatie-experts komen samen",
+    "url": "https://www.eventbrite.nl/e/pizzai-ai-in-2027-agentic-builders-en-transformatie-experts-komen-samen-tickets-2005526033353",
+    "location": "Utrecht, UT",
+    "dates": "Jan 14, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-14 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "Ai"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Investor Connect: Pitch & Deal Flow Night | Amsterdam",
+    "url": "https://www.eventbrite.com/e/investor-connect-pitch-deal-flow-night-amsterdam-tickets-2004808922455",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 19, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-19 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Investment",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup & Business Networking in Amsterdam",
+    "url": "https://www.eventbrite.com/e/startup-business-networking-in-amsterdam-tickets-2004808931482",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 19, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-19 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Networking Amsterdam: Founders, Investors & Talent Mixer",
+    "url": "https://www.eventbrite.com/e/startup-networking-amsterdam-founders-investors-talent-mixer-tickets-2004808914431",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 19, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-19 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Pitch Events Amsterdam: 5 Founders on Stage",
+    "url": "https://www.eventbrite.com/e/startup-pitch-events-amsterdam-5-founders-on-stage-tickets-2004808924461",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 19, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-19 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Does ChatGPT recommend your businesses?",
+    "url": "https://www.eventbrite.nl/e/does-chatgpt-recommend-your-businesses-tickets-2004882017083",
+    "location": "Almere, FL",
+    "dates": "Jan 19, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-01-19 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Localbusinesses"
+    ],
+    "prize": "",
+    "organization": "",
     "curated": false
   },
   {
@@ -117,6 +940,60 @@
     "curated": true
   },
   {
+    "source": "Eventbrite",
+    "title": "CoWalking - A Walking Group for Founders & Entrepreneurs",
+    "url": "https://www.eventbrite.nl/e/cowalking-a-walking-group-for-founders-entrepreneurs-tickets-2005459741071",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 26, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-01-26 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Entrepreneurship"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "7th European EV Charging Infrastructure 2027",
+    "url": "https://www.eventbrite.nl/e/7th-european-ev-charging-infrastructure-2027-tickets-1996787120028",
+    "location": "Amsterdam, NH",
+    "dates": "Jan 28, 2027 \u00b7 8:30 AM",
+    "sort_date": "2027-01-28 08:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Electricmobility"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Product Owner - AI Essentials (PSPO-AIE). A Scrum.org Certified Training.",
+    "url": "https://www.eventbrite.nl/e/product-owner-ai-essentials-pspo-aie-a-scrumorg-certified-training-tickets-2003597313500",
+    "location": "Amsterdam, NH",
+    "dates": "Feb 01, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-02-01 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Business & Professional",
+      "Class, Training, or Workshop",
+      "Agile"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Hackers & Founders Meetup",
     "url": "https://lu.ma/0zrijmq2",
@@ -128,5 +1005,578 @@
     "prize": "",
     "organization": "Hackers & Founders Amsterdam",
     "curated": true
+  },
+  {
+    "source": "Eventbrite",
+    "title": "International Conference on Emerging Technologies, Big Data, & Cloud Comput",
+    "url": "https://www.eventbrite.com/e/international-conference-on-emerging-technologies-big-data-cloud-comput-tickets-2005950570154",
+    "location": "Amsterdam, NH",
+    "dates": "Feb 09, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-02-09 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Cloudcomputing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "The Business Show  Amsterdam 2027",
+    "url": "https://www.eventbrite.co.uk/e/the-business-show-amsterdam-2027-tickets-1991916904081",
+    "location": "Amsterdam, NH",
+    "dates": "Feb 10, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-02-10 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Tradeshow, Consumer Show, or Expo",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "WTC BUILDATHON - Feb 11",
+    "url": "https://www.eventbrite.nl/e/wtc-buildathon-feb-11-tickets-2004954534986",
+    "location": "Amsterdam",
+    "dates": "Feb 11, 2027 \u00b7 10:45 AM",
+    "sort_date": "2027-02-11 10:45:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI for therapists, psychologists, counsellors and coaches",
+    "url": "https://www.eventbrite.nl/e/ai-for-therapists-psychologists-counsellors-and-coaches-tickets-2005504236157",
+    "location": "Amsterdam, NH",
+    "dates": "Feb 12, 2027 \u00b7 4:30 PM",
+    "sort_date": "2027-02-12 16:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Mental health",
+      "Health & Wellness",
+      "Seminar or Talk",
+      "therapy_training"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Almere TechConnect. Friday night community drinks #15. All in yellow party",
+    "url": "https://www.eventbrite.nl/e/almere-techconnect-friday-night-community-drinks-15-all-in-yellow-party-tickets-1996997625656",
+    "location": "Almere, FL",
+    "dates": "Feb 12, 2027 \u00b7 7:00 PM",
+    "sort_date": "2027-02-12 19:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event",
+      "friday_night_drinks"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Builders Amsterdam - Feb 24",
+    "url": "https://www.eventbrite.nl/e/ai-builders-amsterdam-feb-24-tickets-2004954236092",
+    "location": "Amsterdam",
+    "dates": "Feb 24, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-02-24 17:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Amsterdam AI & Testing",
+    "url": "https://www.eventbrite.co.uk/e/amsterdam-ai-testing-tickets-2004770641957",
+    "location": "Amsterdam, NH",
+    "dates": "Feb 25, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-02-25 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Testing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "5th Dutch Speech Tech Day (DuST)",
+    "url": "https://www.eventbrite.com/e/5th-dutch-speech-tech-day-dust-tickets-2004211457421",
+    "location": "Delft, ZH",
+    "dates": "Mar 01, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-03-01 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Language"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Certified Training | Professional Scrum Product Owner (PSPO)",
+    "url": "https://www.eventbrite.nl/e/certified-training-professional-scrum-product-owner-pspo-tickets-2003543831534",
+    "location": "Amsterdam, NH",
+    "dates": "Mar 02, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-03-02 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Class, Training, or Workshop",
+      "Scrum"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Energy for Data Centres: Grid Integration and Co-location with Power Assets",
+    "url": "https://www.eventbrite.nl/e/energy-for-data-centres-grid-integration-and-co-location-with-power-assets-tickets-2002037397750",
+    "location": "Amsterdam, NH",
+    "dates": "Mar 16, 2027 \u00b7 8:30 AM",
+    "sort_date": "2027-03-16 08:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Renewableenergy"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI & Tech Networking Event in Amsterdam  by Ascent Valley",
+    "url": "https://www.eventbrite.com/e/ai-tech-networking-event-in-amsterdam-by-ascent-valley-tickets-2006232517466",
+    "location": "Amsterdam, NH",
+    "dates": "Mar 16, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-03-16 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Startup Tech & AI Networking in Amsterdam",
+    "url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-amsterdam-tickets-2006232516463",
+    "location": "Amsterdam, NH",
+    "dates": "Mar 16, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-03-16 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Business Intelligence and Analytics Summit",
+    "url": "https://www.eventbrite.com/e/business-intelligence-and-analytics-summit-tickets-2000404028298",
+    "location": "Amsterdam",
+    "dates": "Mar 23, 2027 \u00b7 8:00 AM",
+    "sort_date": "2027-03-23 08:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Data"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI Builders Amsterdam - Mar 24",
+    "url": "https://www.eventbrite.nl/e/ai-builders-amsterdam-mar-24-tickets-2004954618235",
+    "location": "Amsterdam",
+    "dates": "Mar 24, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-03-24 17:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Meeting or Networking Event"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Tech Founder Connect [Conference]",
+    "url": "https://www.eventbrite.nl/e/tech-founder-connect-conference-tickets-1996982083168",
+    "location": "Almere, FL",
+    "dates": "Mar 26, 2027 \u00b7 3:00 PM",
+    "sort_date": "2027-03-26 15:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Almere"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Reconnect Expo Amsterdam 2027",
+    "url": "https://www.eventbrite.co.uk/e/reconnect-expo-amsterdam-2027-tickets-1987835779327",
+    "location": "Amsterdam, NH",
+    "dates": "Apr 06, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-04-06 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Business & Professional",
+      "Tradeshow, Consumer Show, or Expo",
+      "Ai"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "RISER (tm) Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/riser-tm-europe-2027-tickets-2003540090344",
+    "location": "Lijnden, NH",
+    "dates": "Apr 06, 2027 \u00b7 1:00 PM",
+    "sort_date": "2027-04-06 13:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Sustainability"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Lifestyle Business Bootcamp 10e editie",
+    "url": "https://www.eventbrite.nl/e/tickets-lifestyle-business-bootcamp-10e-editie-2005724568176",
+    "location": "nederland",
+    "dates": "Apr 12, 2027 \u00b7 1:00 PM",
+    "sort_date": "2027-04-12 13:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Workshops"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Green Mobility Exchange 2027",
+    "url": "https://www.eventbrite.nl/e/green-mobility-exchange-2027-tickets-2004073176820",
+    "location": "Amsterdam",
+    "dates": "Apr 14, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-04-14 09:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Electricvehicles"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Amsterdam Tech COnnect",
+    "url": "https://www.eventbrite.co.uk/e/amsterdam-tech-connect-tickets-1988716542714",
+    "location": "Amsterdam, NH",
+    "dates": "Apr 15, 2027 \u00b7 6:30 PM",
+    "sort_date": "2027-04-15 18:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Amsterdam Tech COnnect 2027",
+    "url": "https://www.eventbrite.pt/e/amsterdam-tech-connect-2027-tickets-2005274120876",
+    "location": "Amsterdam",
+    "dates": "Apr 15, 2027 \u00b7 6:30 PM",
+    "sort_date": "2027-04-15 18:30:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "amsterdamtech2027"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Amsterdam 2027 Venture Capital World Summit",
+    "url": "https://www.eventbrite.com/e/amsterdam-2027-venture-capital-world-summit-tickets-1989214720778",
+    "location": "Amsterdam, NH",
+    "dates": "Apr 20, 2027 \u00b7 1:00 PM",
+    "sort_date": "2027-04-20 13:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Conference",
+      "Business"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Women in Tech 2027 - Amsterdam Employer Ticket",
+    "url": "https://www.eventbrite.com/e/women-in-tech-2027-amsterdam-employer-ticket-tickets-2002922886270",
+    "location": "Amsterdam",
+    "dates": "May 04, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-05-04 18:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Conference",
+      "Diversityintech"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "DSC Next Conference 2027 | Amsterdam, Netherlands",
+    "url": "https://www.eventbrite.ca/e/biglietti-dsc-next-conference-2027-amsterdam-netherlands-1991033638209",
+    "location": "Lijnden, NH",
+    "dates": "May 20, 2027 \u00b7 10:00 AM",
+    "sort_date": "2027-05-20 10:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Conference",
+      "Events"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Lifestyle Business  Fair & launch magazine SS27",
+    "url": "https://www.eventbrite.nl/e/tickets-lifestyle-business-fair-launch-magazine-ss27-2004515564012",
+    "location": "nederland",
+    "dates": "May 24, 2027 \u00b7 12:30 PM",
+    "sort_date": "2027-05-24 12:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Meeting or Networking Event",
+      "Networking"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "TECHSPO Amsterdam 2027 Technology Expo (AI ~ SaaS ~ AdTech ~ MarTech)",
+    "url": "https://www.eventbrite.com/e/techspo-amsterdam-2027-technology-expo-ai-saas-adtech-martech-tickets-1995179960972",
+    "location": "Amsterdam, NH",
+    "dates": "Sep 14, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-09-14 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Sales & Marketing",
+      "Business & Professional",
+      "Tradeshow, Consumer Show, or Expo",
+      "Marketing"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "S&OP & Integrated Business Planning Summit",
+    "url": "https://www.eventbrite.com/e/sop-integrated-business-planning-summit-tickets-2005081971151",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 14, 2027 \u00b7 6:30 AM",
+    "sort_date": "2027-10-14 06:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Startups & Small Business",
+      "Business & Professional",
+      "Conference",
+      "integrated_planning"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Edge Computing Expo Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/edge-computing-expo-europe-2027-tickets-2004715071745",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 19, 2027 \u00b7 8:30 AM",
+    "sort_date": "2027-10-19 08:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Conference",
+      "Networking",
+      "Tech"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "IoT Tech Expo Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/iot-tech-expo-europe-2027-tickets-2004714782881",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 19, 2027 \u00b7 8:30 AM",
+    "sort_date": "2027-10-19 08:30:00",
+    "state": "upcoming",
+    "themes": [
+      "Science & Technology",
+      "Conference",
+      "Iot",
+      "Internetofthings"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "AI & Big Data Expo Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/ai-big-data-expo-europe-2027-tickets-2004580791108",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 19, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-10-19 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "Other",
+      "Conference",
+      "Technology",
+      "Data"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "Data Centre Expo Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/data-centre-expo-europe-2027-tickets-2004580925510",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 19, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-10-19 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Tradeshow, Consumer Show, or Expo",
+      "datacentreexpo2027"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
+  },
+  {
+    "source": "Eventbrite",
+    "title": "TechEx Europe 2027",
+    "url": "https://www.eventbrite.co.uk/e/techex-europe-2027-tickets-2004585663682",
+    "location": "Amsterdam, NH",
+    "dates": "Oct 19, 2027 \u00b7 9:00 AM",
+    "sort_date": "2027-10-19 09:00:00",
+    "state": "upcoming",
+    "themes": [
+      "High Tech",
+      "Science & Technology",
+      "Tradeshow, Consumer Show, or Expo",
+      "digital_innovation"
+    ],
+    "prize": "",
+    "organization": "",
+    "curated": false
   }
 ]
