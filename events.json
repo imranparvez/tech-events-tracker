@@ -1,19 +1,6 @@
 [
   {
     "source": "Meetup",
-    "title": "Women in AI+security+data governance and engineering - Friday Monthly Meeting",
-    "url": "https://www.meetup.com/women-in-green-clean-ai-meetup-group/events/317521252/",
-    "location": "Online",
-    "dates": "Dec 18, 2026 \u00b7 4:00 PM",
-    "sort_date": "2026-12-18 16:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Women in AI+security+energy+data governance Meetup Group",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
     "title": "Let's talk AI",
     "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
     "location": "Online",
@@ -27,15 +14,15 @@
   },
   {
     "source": "Meetup",
-    "title": "AI for Developers at the Turn of the Year",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773740/",
+    "title": "Lead Like You Have a Chief of Staff: The AI Workshop for CEOs [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707368/",
     "location": "Online",
-    "dates": "Dec 26, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-26 10:30:00",
+    "dates": "Dec 21, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-21 12:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "The Ubuntu TechHive North America",
+    "organization": "The AI Briefing Room",
     "curated": false
   },
   {
