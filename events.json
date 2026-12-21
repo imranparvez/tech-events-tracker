@@ -40,6 +40,32 @@
   },
   {
     "source": "Meetup",
+    "title": "No Developer Needed: Build a Custom Tool for Your Business [ONLINE]",
+    "url": "https://www.meetup.com/ai-founders-sunset-club/events/317707393/",
+    "location": "Online",
+    "dates": "Dec 22, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-22 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Founders Sunset Club",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI Book Club: An Illustrated Guide to AI Agents",
+    "url": "https://www.meetup.com/ai-builders-and-learners-sf/events/316685067/",
+    "location": "Online",
+    "dates": "Dec 22, 2026 \u00b7 1:00 PM",
+    "sort_date": "2026-12-22 13:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Builders and Learners SF",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
     "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
     "url": "https://www.meetup.com/texas-information-technology-meetup-group/events/317747592/",
     "location": "Online",
@@ -53,28 +79,15 @@
   },
   {
     "source": "Meetup",
-    "title": "AI, Art & Vibecoding - StrangeNew.World (Online Only, not @310)",
-    "url": "https://www.meetup.com/ai-art-and-vibecoding/events/317432869/",
+    "title": "No Editor, No Problem: Short-Form Video with AI for Small Businesses [ONLINE]",
+    "url": "https://www.meetup.com/ai-founders-sunset-club/events/317849699/",
     "location": "Online",
-    "dates": "Dec 25, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-25 15:00:00",
+    "dates": "Dec 23, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-23 12:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI, Art & Vibecoding -  StrangeNew.World",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Webinar (free): Ai and Agile",
-    "url": "https://www.meetup.com/lat_webinars/events/317477185/",
-    "location": "Online",
-    "dates": "Jan 04, 2027 \u00b7 11:30 AM",
-    "sort_date": "2027-01-04 11:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Lean Agile Training Webinars",
+    "organization": "AI Founders Sunset Club",
     "curated": false
   },
   {
@@ -115,6 +128,19 @@
     "prize": "",
     "organization": "The Stack",
     "curated": true
+  },
+  {
+    "source": "Luma",
+    "title": "dev_night Amsterdam: The Actionable Agent",
+    "url": "https://lu.ma/devnight-amsterdam-0127",
+    "location": "Amsterdam, Netherlands",
+    "dates": "Jan 21, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-21 17:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Auth0 Events - Europe",
+    "curated": false
   },
   {
     "source": "Luma",
