@@ -40,6 +40,19 @@
   },
   {
     "source": "Meetup",
+    "title": "AI for Developers: Productivity, Building, and Dev Setup",
+    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317773752/",
+    "location": "Online",
+    "dates": "Jan 09, 2027 \u00b7 10:30 AM",
+    "sort_date": "2027-01-09 10:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The Ubuntu TechHive North America",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
     "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
     "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
     "location": "Des Moines, IA",
