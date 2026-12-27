@@ -1,15 +1,15 @@
 [
   {
     "source": "Meetup",
-    "title": "WELCOME BACK 2027 EVENT | AI GROWTH CIRCLE | FREE/REMOTE",
-    "url": "https://www.meetup.com/ai-growth-circle/events/317539613/",
+    "title": "Introducing Kobo: A Modern, AI-Conscious Programming Language",
+    "url": "https://www.meetup.com/technology-ai/events/317770475/",
     "location": "Online",
-    "dates": "Jan 05, 2027 \u00b7 7:00 PM",
-    "sort_date": "2027-01-05 19:00:00",
+    "dates": "Dec 28, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-28 15:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Growth Circle",
+    "organization": "technology.ai",
     "curated": false
   },
   {
@@ -27,15 +27,15 @@
   },
   {
     "source": "Meetup",
-    "title": "Beyond the Prompt: Harness and Loop Engineering for Coding Agents",
-    "url": "https://www.meetup.com/chicago-tech-exchange/events/317387941/",
-    "location": "Chicago, IL",
-    "dates": "Jan 07, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-07 18:00:00",
+    "title": "Making AI Measurable: From Token Counts to Business Impact",
+    "url": "https://www.meetup.com/des-moines-data-analytics/events/317751149/",
+    "location": "Online",
+    "dates": "Jan 08, 2027 \u00b7 12:00 PM",
+    "sort_date": "2027-01-08 12:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Chicago Tech Exchange",
+    "organization": "Des Moines Data & Analytics",
     "curated": false
   },
   {
@@ -49,6 +49,19 @@
     "themes": [],
     "prize": "",
     "organization": "The Ubuntu TechHive North America",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
+    "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
+    "location": "Des Moines, IA",
+    "dates": "Jan 19, 2027 \u00b7 5:30 PM",
+    "sort_date": "2027-01-19 17:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Des Moines Artificial Intelligence Group",
     "curated": false
   },
   {
@@ -101,19 +114,6 @@
     "themes": [],
     "prize": "",
     "organization": "Auth0 Events - Europe",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Chicago AI Collective: AI Strategy & Happy Hour",
-    "url": "https://www.meetup.com/chicago-networking-ai-strategy-for-business-leaders/events/317136762/",
-    "location": "Chicago, IL",
-    "dates": "Jan 21, 2027 \u00b7 5:30 PM",
-    "sort_date": "2027-01-21 17:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Chicago AI Collective for Business Strategy & Human Connect",
     "curated": false
   },
   {
