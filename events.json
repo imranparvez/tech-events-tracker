@@ -1,15 +1,15 @@
 [
   {
     "source": "Meetup",
-    "title": "AI-Assisted Fault Injection: Which Failures Should We Test?",
-    "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317830801/",
-    "location": "Online",
-    "dates": "Jan 06, 2027 \u00b7 4:00 PM",
-    "sort_date": "2027-01-06 16:00:00",
+    "title": "Founders Running Club :: Easy 5-10km Run + Talks",
+    "url": "https://www.meetup.com/founders-running-club/events/317785289/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 02, 2027 \u00b7 9:30 AM",
+    "sort_date": "2027-01-02 09:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Innovate QA Meetup Group",
+    "organization": "Founders Running Club :: San Francisco",
     "curated": false
   },
   {
@@ -27,28 +27,28 @@
   },
   {
     "source": "Meetup",
-    "title": "AI & Intelligent Testing - How AI is Redefining Test Automation and Execution",
-    "url": "https://www.meetup.com/innovate-qa-seattle-meetup-group/events/317045834/",
-    "location": "Online",
-    "dates": "Jan 13, 2027 \u00b7 4:00 PM",
-    "sort_date": "2027-01-13 16:00:00",
+    "title": "OpenOakland - Civic Tech for the Community January Meeting",
+    "url": "https://www.meetup.com/openoakland/events/317959106/",
+    "location": "Oakland, ca",
+    "dates": "Jan 12, 2027 \u00b7 6:30 PM",
+    "sort_date": "2027-01-12 18:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Innovate QA Meetup Group",
+    "organization": "OpenOakland",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "DSM AI Group Monthly Meeting (Speaker TBD)",
-    "url": "https://www.meetup.com/des-moines-artificial-intelligence-group/events/317469033/",
-    "location": "Des Moines, IA",
-    "dates": "Jan 19, 2027 \u00b7 5:30 PM",
-    "sort_date": "2027-01-19 17:30:00",
+    "title": "Stripe Developer Meetup (Downtown) San Francisco January 2027",
+    "url": "https://www.meetup.com/stripe-san-francisco/events/317499595/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 14, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-14 18:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Des Moines Artificial Intelligence Group",
+    "organization": "Stripe San Francisco",
     "curated": false
   },
   {
@@ -104,6 +104,32 @@
     "curated": false
   },
   {
+    "source": "Meetup",
+    "title": "SF Hackers/Founders @ Local Edition",
+    "url": "https://www.meetup.com/hackers-and-founders/events/317494248/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 21, 2027 \u00b7 6:00 PM",
+    "sort_date": "2027-01-21 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Hackers/Founders",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Bayesian A/B Testing: From Posterior Probabilities to Experimental Design",
+    "url": "https://www.meetup.com/usf-data-science-and-ai-speaker-series/events/317875001/",
+    "location": "San Francisco, CA",
+    "dates": "Jan 22, 2027 \u00b7 12:30 PM",
+    "sort_date": "2027-01-22 12:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "USF Data Science & Artificial Intelligence Speaker Series",
+    "curated": false
+  },
+  {
     "source": "Luma",
     "title": "Storywise x Adyen: Owning your Growth | Storytelling and Business Networking",
     "url": "https://lu.ma/un3c2c84",
@@ -114,19 +140,6 @@
     "themes": [],
     "prize": "",
     "organization": "Personal",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Using AI Evals to Iterate on Your AI System",
-    "url": "https://www.meetup.com/devopsdsm/events/317992716/",
-    "location": "Urbandale, IA",
-    "dates": "Jan 27, 2027 \u00b7 6:00 PM",
-    "sort_date": "2027-01-27 18:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "DevOpsDSM",
     "curated": false
   },
   {
